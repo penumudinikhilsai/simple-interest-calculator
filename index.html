@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Interest Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="card">
+    <h1 class="title">Simple Interest Calculator</h1>
+    <p class="subtitle">Calculate interest and total amount in seconds</p>
+
+    <form id="interest-form" novalidate>
+      <div class="field">
+        <label for="principal">Principal Amount (₹)</label>
+        <input type="number" id="principal" placeholder="e.g. 10000" min="0" step="any">
+      </div>
+
+      <div class="field">
+        <label for="rate">Annual Interest Rate (%)</label>
+        <input type="number" id="rate" placeholder="e.g. 5" min="0" step="any">
+      </div>
+
+      <div class="field">
+        <label for="time">Time (Years)</label>
+        <input type="number" id="time" placeholder="e.g. 3" min="0" step="any">
+      </div>
+
+      <div class="error" id="error-message" role="alert"></div>
+
+      <div class="buttons">
+        <button type="submit" class="btn btn-primary">Calculate</button>
+        <button type="button" class="btn btn-secondary" id="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <section class="result" id="result-section" hidden>
+      <h2>Result</h2>
+      <div class="result-row">
+        <span>Simple Interest</span>
+        <strong id="simple-interest">₹0.00</strong>
+      </div>
+      <div class="result-row total">
+        <span>Total Amount</span>
+        <strong id="total-amount">₹0.00</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
